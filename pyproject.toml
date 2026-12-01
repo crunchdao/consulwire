@@ -29,7 +29,7 @@ classifiers = [
 dependencies = [
     "anyio>=4.0",
     "httpx>=0.27",
-    "typing-extensions>=4.12",
+    "typing-extensions>=4.16.0",
 ]
 
 [project.optional-dependencies]
