@@ -28,7 +28,7 @@ classifiers = [
 ]
 dependencies = [
     "anyio>=4.0",
-    "httpx>=0.27",
+    "httpx>=0.29.0",
     "typing-extensions>=4.12",
 ]
 
